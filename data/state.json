@@ -1308,7 +1308,7 @@
     "side": "SHORT",
     "size": 311347.1,
     "entry": 0.09254,
-    "notional": 26947.091505
+    "notional": 26875.481672
    }
   },
   "0x36f5e448c9cf0032551e58919cf4eabefcd742c1": {
@@ -5599,13 +5599,13 @@
     "side": "LONG",
     "size": 1.0,
     "entry": 59752.0,
-    "notional": 61164.0
+    "notional": 61253.1
    },
    "ZEC": {
     "side": "LONG",
     "size": 120.0,
     "entry": 762.2357,
-    "notional": 102484.8
+    "notional": 103128.0
    }
   },
   "0x9661390ea53e4cc9b7e02b441897132cbc771cda": {},
@@ -7062,13 +7062,13 @@
     "side": "LONG",
     "size": 1000.0,
     "entry": 69.0,
-    "notional": 70599.0
+    "notional": 70649.0
    },
    "VVV": {
     "side": "SHORT",
     "size": 2013.36,
     "entry": 26.5953,
-    "notional": 51515.84232
+    "notional": 51699.05808
    }
   },
   "0x4bc9a771cd2c96cb2a4501f2c049402b4e7e11b3": {},
@@ -7136,13 +7136,13 @@
     "side": "SHORT",
     "size": 0.152,
     "entry": 72288.3,
-    "notional": 9296.928
+    "notional": 9310.152
    },
    "HYPE": {
     "side": "SHORT",
     "size": 14018.74,
     "entry": 82.9158,
-    "notional": 989709.02526
+    "notional": 990227.71864
    }
   },
   "0x4cd80aa0ce4881eb8679eda1f6fbe3d89aec0f7f": {},
@@ -7859,7 +7859,7 @@
     "side": "SHORT",
     "size": 2.5,
     "entry": 60759.4,
-    "notional": 152910.0
+    "notional": 153127.5
    }
   },
   "0x6519f3ae07666567115220542f6dbfb443de06a8": {},
@@ -8163,13 +8163,13 @@
     "side": "LONG",
     "size": 7.15973,
     "entry": 58266.0,
-    "notional": 437960.6841
+    "notional": 438511.98331
    },
    "ETH": {
     "side": "LONG",
     "size": 3104.6684,
     "entry": 1640.16,
-    "notional": 5312460.192608
+    "notional": 5328542.37492
    }
   },
   "0xb500db6beeef74976961fe3e1d70158fcbf64ceb": {},
@@ -8314,7 +8314,7 @@
     "side": "SHORT",
     "size": 275.764,
     "entry": 530.87,
-    "notional": 107115.01052
+    "notional": 107164.64804
    }
   },
   "0x980263ee82685d190861ff7915584f563c3b1e8f": {},
@@ -8470,20 +8470,13 @@
   },
   "0x8da9e2e97cfea9006512d9f25757e9c0a4982bfd": {},
   "0x388b3ea2d5fa291e47ecb9f5570012d84a891180": {},
-  "0x514a1a2083bd3be12caa8e1c125e8b6c46e6ba94": {
-   "BTC": {
-    "side": "SHORT",
-    "size": 6.5124,
-    "entry": 61278.7,
-    "notional": 398324.4336
-   }
-  },
+  "0x514a1a2083bd3be12caa8e1c125e8b6c46e6ba94": {},
   "0xa39d3f9e007c63b81a89ac606c16203814ede83a": {
    "HYPE": {
     "side": "SHORT",
     "size": 6180.0,
     "entry": 67.9611,
-    "notional": 436301.82
+    "notional": 436530.48
    }
   },
   "0x7a268d439cd9999988ca54b68dff5b2710e8f8ee": {
@@ -8491,12 +8484,12 @@
     "side": "LONG",
     "size": 90.54,
     "entry": 765.6299,
-    "notional": 77340.1734
+    "notional": 77749.4142
    }
   },
   "0x6d0f45ff715be94632e4f15b81714836ff034e23": {}
  },
- "cycle": 39874,
+ "cycle": 39877,
  "fail_counts": {
   "0x3daf7f1cfd1c289e9b2fb7abb2efbd39f77455d7": 0,
   "0x6807f127eaf85e3d0b9dbc7971bbed2afd041f8d": 0,
@@ -9566,27 +9559,13 @@
   "0x6d0f45ff715be94632e4f15b81714836ff034e23": 0
  },
  "paper": {
-  "equity": 121.64058516929263,
-  "positions": {
-   "BTC": {
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry": 61322.097850000006,
-    "notional": 164.2449433485303,
-    "margin": 54.748314449510104,
-    "src": "0x514a1a2083bd3be12caa8e1c125e8b6c46e6ba94",
-    "opened": "2026-12-01T11:28:08+00:00",
-    "opened_ts": 1796124488.8550658,
-    "tag": "copy",
-    "convergence": 3,
-    "last_funding_ts": 1796128523.4549077
-   }
-  },
-  "realized": 34.12577689185132,
-  "fees_paid": 12.852809077590694,
-  "wins": 197,
+  "equity": 121.84980594335839,
+  "positions": {},
+  "realized": 34.35942125857988,
+  "fees_paid": 12.877410772437964,
+  "wins": 198,
   "losses": 195,
-  "funding_net": 0.36761735503401827
+  "funding_net": 0.3677954572184864
  },
  "equity_curve": [
   {
@@ -208958,6 +208937,21 @@
    "t": "2026-12-01T12:35:12+00:00",
    "cycle": 39874,
    "equity_mtm": 122.1163
+  },
+  {
+   "t": "2026-12-01T12:40:25+00:00",
+   "cycle": 39875,
+   "equity_mtm": 121.9959
+  },
+  {
+   "t": "2026-12-01T12:45:35+00:00",
+   "cycle": 39876,
+   "equity_mtm": 121.8498
+  },
+  {
+   "t": "2026-12-01T12:50:45+00:00",
+   "cycle": 39877,
+   "equity_mtm": 121.8498
   }
  ],
  "elite": [
