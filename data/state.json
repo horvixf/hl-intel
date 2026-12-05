@@ -5246,7 +5246,7 @@
     "side": "SHORT",
     "size": 3.5,
     "entry": 62487.9,
-    "notional": 155001.0
+    "notional": 156551.5
    }
   },
   "0x0bcde2b0e3795daa6b3b5fa6d3e52550bbfe101e": {
@@ -7436,7 +7436,7 @@
     "side": "LONG",
     "size": 25.0,
     "entry": 1403.87,
-    "notional": 34905.0
+    "notional": 35152.5
    }
   },
   "0x4c28f4c1b229ccfd1b76455422aafbb811762bf2": {},
@@ -7454,7 +7454,7 @@
     "side": "SHORT",
     "size": 1.44383,
     "entry": 56056.2,
-    "notional": 63941.45538
+    "notional": 64581.07207
    }
   },
   "0xe56cfad394121c46e908f33533a9c15de430bb55": {
@@ -7826,7 +7826,7 @@
     "side": "SHORT",
     "size": 67.42847,
     "entry": 49680.0,
-    "notional": 2986474.36477
+    "notional": 3017086.89015
    }
   },
   "0xaeb5a922adc2101bd4e4dfbb366f153615485d6a": {
@@ -7834,7 +7834,7 @@
     "side": "SHORT",
     "size": 3.0,
     "entry": 60449.6,
-    "notional": 132858.0
+    "notional": 134187.0
    }
   },
   "0x6519f3ae07666567115220542f6dbfb443de06a8": {},
@@ -8056,13 +8056,13 @@
     "side": "LONG",
     "size": 9.87836,
     "entry": 47061.9,
-    "notional": 437473.05096
+    "notional": 441849.16444
    },
    "SOL": {
     "side": "LONG",
     "size": 1864.53,
     "entry": 58.7246,
-    "notional": 106340.485302
+    "notional": 107480.83185
    }
   },
   "0x8ec2a3d1fa0c085bb1b9752d6b1398f4752bd981": {
@@ -8261,7 +8261,7 @@
     "side": "SHORT",
     "size": 9.6194,
     "entry": 71270.9,
-    "notional": 426052.8454
+    "notional": 430420.053
    }
   },
   "0x43227629cdba0b8cedfc307dec96eb4ae050ad14": {},
@@ -8536,7 +8536,7 @@
     "side": "SHORT",
     "size": 5.0,
     "entry": 53827.5,
-    "notional": 221455.0
+    "notional": 223725.0
    }
   },
   "0xd9285a970b2f24a630ee3f288a8dfbd11cf30ef3": {
@@ -8544,7 +8544,7 @@
     "side": "SHORT",
     "size": 0.82,
     "entry": 49605.6,
-    "notional": 36318.62
+    "notional": 36690.9
    }
   },
   "0x60ff557b93add579a41fbdb18fdc20c064ac3d76": {},
@@ -8553,7 +8553,7 @@
     "side": "LONG",
     "size": 7.81085,
     "entry": 44716.2,
-    "notional": 345911.3031
+    "notional": 349371.50965
    }
   },
   "0x1d30f3dc2891f6dddb4a4485f2b6276abaa2da39": {},
@@ -8563,7 +8563,7 @@
   "0x92b75a5bfb7be7911747276ad335b8f5da3ce0f4": {},
   "0xd782155ed306c0a8b3ffdd3fd5608429489c8198": {}
  },
- "cycle": 40926,
+ "cycle": 40929,
  "fail_counts": {
   "0x3daf7f1cfd1c289e9b2fb7abb2efbd39f77455d7": 0,
   "0x6807f127eaf85e3d0b9dbc7971bbed2afd041f8d": 0,
@@ -9655,7 +9655,7 @@
   "0xd782155ed306c0a8b3ffdd3fd5608429489c8198": 0
  },
  "paper": {
-  "equity": 115.62847166550502,
+  "equity": 115.62915035483327,
   "positions": {
    "BTC": {
     "coin": "BTC",
@@ -9668,14 +9668,14 @@
     "opened_ts": 1796332843.4416394,
     "tag": "copy",
     "convergence": 6,
-    "last_funding_ts": 1796450400.0625608
+    "last_funding_ts": 1796451333.6672022
    }
   },
   "realized": 28.68655633425039,
   "fees_paid": 13.51113138860974,
   "wins": 204,
   "losses": 204,
-  "funding_net": 0.45304671986676365
+  "funding_net": 0.45372540919501714
  },
  "equity_curve": [
   {
@@ -214307,6 +214307,21 @@
    "t": "2026-12-05T05:59:49+00:00",
    "cycle": 40926,
    "equity_mtm": 152.3032
+  },
+  {
+   "t": "2026-12-05T06:05:01+00:00",
+   "cycle": 40927,
+   "equity_mtm": 151.6134
+  },
+  {
+   "t": "2026-12-05T06:10:12+00:00",
+   "cycle": 40928,
+   "equity_mtm": 150.7755
+  },
+  {
+   "t": "2026-12-05T06:15:22+00:00",
+   "cycle": 40929,
+   "equity_mtm": 150.5574
   }
  ],
  "elite": [
