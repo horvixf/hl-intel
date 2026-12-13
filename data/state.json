@@ -2309,7 +2309,7 @@
     "side": "SHORT",
     "size": 300.0,
     "entry": 1462.0,
-    "notional": 443220.0
+    "notional": 442470.0
    }
   },
   "0x8eff8ff863c1a54ec6697b7ad98fe30aa344bd5e": {
@@ -7442,7 +7442,7 @@
     "side": "LONG",
     "size": 1.22944,
     "entry": 47177.5,
-    "notional": 58968.737216
+    "notional": 58877.8816
    }
   },
   "0xe56cfad394121c46e908f33533a9c15de430bb55": {
@@ -7809,7 +7809,7 @@
     "side": "SHORT",
     "size": 2.5,
     "entry": 52832.0,
-    "notional": 119909.75
+    "notional": 119725.0
    }
   },
   "0x6519f3ae07666567115220542f6dbfb443de06a8": {},
@@ -8143,19 +8143,19 @@
     "side": "LONG",
     "size": 66.0,
     "entry": 46306.1,
-    "notional": 3165617.4
+    "notional": 3160740.0
    },
    "SOL": {
     "side": "SHORT",
     "size": 59771.0,
     "entry": 63.8076,
-    "notional": 3456915.556
+    "notional": 3450818.914
    },
    "HYPE": {
     "side": "SHORT",
     "size": 100.0,
     "entry": 89.6353,
-    "notional": 6160.67
+    "notional": 6153.46
    }
   },
   "0x0d4fc1f249fa41ad134dfc4a31e4ba00e8c06dc6": {},
@@ -8243,13 +8243,13 @@
     "side": "SHORT",
     "size": 7.27829,
     "entry": 70982.0,
-    "notional": 349095.173731
+    "notional": 348586.42126
    },
    "ETH": {
     "side": "SHORT",
     "size": 26.1437,
     "entry": 1530.0,
-    "notional": 38622.08801
+    "notional": 38559.34313
    }
   },
   "0x43227629cdba0b8cedfc307dec96eb4ae050ad14": {},
@@ -8519,7 +8519,7 @@
     "side": "SHORT",
     "size": 1.82,
     "entry": 49540.0,
-    "notional": 87294.298
+    "notional": 87159.8
    }
   },
   "0x60ff557b93add579a41fbdb18fdc20c064ac3d76": {},
@@ -8758,61 +8758,61 @@
     "side": "SHORT",
     "size": 0.4,
     "entry": 79534.2,
-    "notional": 19185.56
+    "notional": 19156.0
    },
    "APT": {
     "side": "SHORT",
     "size": 2153.0,
     "entry": 0.6435,
-    "notional": 721.255
+    "notional": 719.3173
    },
    "PENDLE": {
     "side": "SHORT",
     "size": 2007.0,
     "entry": 1.8006,
-    "notional": 1902.611916
+    "notional": 1898.622
    },
    "JUP": {
     "side": "SHORT",
     "size": 29346.0,
     "entry": 0.26315,
-    "notional": 5925.25086
+    "notional": 5912.33862
    },
    "PURR": {
     "side": "SHORT",
     "size": 41987.0,
     "entry": 0.12889,
-    "notional": 2484.916621
+    "notional": 2480.424012
    },
    "HYPE": {
     "side": "SHORT",
     "size": 80.0,
     "entry": 72.8897,
-    "notional": 4929.92
+    "notional": 4922.768
    },
    "MON": {
     "side": "SHORT",
     "size": 209668.0,
     "entry": 0.028623,
-    "notional": 1438.532148
+    "notional": 1438.741816
    },
    "LIT": {
     "side": "SHORT",
     "size": 2732.0,
     "entry": 3.397929,
-    "notional": 5810.8274
+    "notional": 5773.8088
    },
    "CASHCAT": {
     "side": "SHORT",
     "size": 19496.0,
     "entry": 0.205878,
-    "notional": 1031.201928
+    "notional": 1025.09968
    },
    "XTEN": {
     "side": "SHORT",
     "size": 743.0,
     "entry": 0.144335,
-    "notional": 110.205475
+    "notional": 110.21662
    }
   },
   "0xc8c05a358cbd5fb52b15ae096aaf8776f8bb799a": {},
@@ -8821,7 +8821,7 @@
     "side": "SHORT",
     "size": 34317089.0,
     "entry": 0.01423,
-    "notional": 235449.547629
+    "notional": 235483.864718
    }
   },
   "0xbd27a3315a9bfa4a7c39e28b27bb66b941f4e728": {},
@@ -8940,7 +8940,7 @@
     "side": "SHORT",
     "size": 85.0,
     "entry": 48078.1,
-    "notional": 4077025.0
+    "notional": 4070990.0
    }
   },
   "0xff042b176367926e1ce92071957f6a0a4cdce2f9": {
@@ -8948,11 +8948,11 @@
     "side": "SHORT",
     "size": 10.75406,
     "entry": 47566.4,
-    "notional": 515818.4879
+    "notional": 515054.94964
    }
   }
  },
- "cycle": 43342,
+ "cycle": 43343,
  "fail_counts": {
   "0x3daf7f1cfd1c289e9b2fb7abb2efbd39f77455d7": 0,
   "0x6807f127eaf85e3d0b9dbc7971bbed2afd041f8d": 0,
@@ -226814,6 +226814,11 @@
   {
    "t": "2026-12-13T19:56:23+00:00",
    "cycle": 43342,
+   "equity_mtm": 174.4888
+  },
+  {
+   "t": "2026-12-13T20:01:35+00:00",
+   "cycle": 43343,
    "equity_mtm": 174.4888
   }
  ],
