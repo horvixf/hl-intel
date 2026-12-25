@@ -8346,19 +8346,19 @@
     "side": "LONG",
     "size": 6.10519,
     "entry": 49715.8,
-    "notional": 301822.27803
+    "notional": 301944.38183
    },
    "ETH": {
     "side": "LONG",
     "size": 8.096,
     "entry": 1575.54,
-    "notional": 12752.0096
+    "notional": 12755.81472
    },
    "ZEC": {
     "side": "SHORT",
     "size": 15.86,
     "entry": 800.5589,
-    "notional": 12760.3216
+    "notional": 12720.0372
    }
   },
   "0xe445283d46d814af9ab554d5afb40afb28b91935": {},
@@ -8487,7 +8487,7 @@
     "side": "LONG",
     "size": 30.0,
     "entry": 49508.2,
-    "notional": 1483200.0
+    "notional": 1483710.0
    }
   },
   "0xd9285a970b2f24a630ee3f288a8dfbd11cf30ef3": {
@@ -8704,7 +8704,7 @@
     "side": "LONG",
     "size": 9.25931,
     "entry": 46878.1,
-    "notional": 457752.50847
+    "notional": 457937.69467
    }
   },
   "0x26ae45a9972e48bea4e22be17a848c41804e2b51": {
@@ -9140,7 +9140,7 @@
     "side": "SHORT",
     "size": 19.34213,
     "entry": 49240.3,
-    "notional": 956216.88081
+    "notional": 956603.72341
    }
   },
   "0x2272415ad9db0526f4db629f3f03637780510309": {},
@@ -9159,7 +9159,7 @@
     "side": "LONG",
     "size": 3592036.8,
     "entry": 0.05084,
-    "notional": 216815.341248
+    "notional": 216959.02272
    }
   },
   "0x096eceb86a9d9a2baa07315464daaa84d0cc07d1": {},
@@ -9206,7 +9206,7 @@
     "side": "LONG",
     "size": 4.11635,
     "entry": 46897.4,
-    "notional": 203499.99495
+    "notional": 203582.32195
    }
   },
   "0x50d10bea65304d2c7b04f404141302a4acb2ee97": {
@@ -9324,7 +9324,7 @@
     "side": "LONG",
     "size": 4.65821,
     "entry": 43893.0,
-    "notional": 230287.92777
+    "notional": 230381.09197
    }
   },
   "0xc86781f99078e71c2cbf9cd8b9712d52b28b6e65": {},
@@ -9334,7 +9334,7 @@
     "side": "SHORT",
     "size": 8.83371,
     "entry": 46694.8,
-    "notional": 436712.12127
+    "notional": 436888.79547
    }
   },
   "0xd5e651072b526b8928cc83b4641575b8c3a42e27": {
@@ -9342,7 +9342,7 @@
     "side": "SHORT",
     "size": 100.0,
     "entry": 49913.7,
-    "notional": 4943700.0
+    "notional": 4945700.0
    }
   },
   "0x3923ef072f51e306f8c9b9e91adb7bc920da0dab": {
@@ -9350,7 +9350,7 @@
     "side": "LONG",
     "size": 1.78703,
     "entry": 48270.6,
-    "notional": 88345.40211
+    "notional": 88381.14271
    }
   },
   "0x5c434b828c5f7436b347723545bf3cb956356b4c": {},
@@ -9360,13 +9360,13 @@
     "side": "SHORT",
     "size": 7.36,
     "entry": 46697.1,
-    "notional": 363856.32
+    "notional": 364003.52
    },
    "ZEC": {
     "side": "SHORT",
     "size": 490.31,
     "entry": 612.5189,
-    "notional": 394483.8136
+    "notional": 393238.4262
    }
   },
   "0x32913453dba9e4d377c7b9f0037ca5891c7ce025": {
@@ -9374,11 +9374,11 @@
     "side": "SHORT",
     "size": 1.21498,
     "entry": 49980.4,
-    "notional": 60064.96626
+    "notional": 60089.26586
    }
   }
  },
- "cycle": 46712,
+ "cycle": 46715,
  "fail_counts": {
   "0x3daf7f1cfd1c289e9b2fb7abb2efbd39f77455d7": 0,
   "0x6807f127eaf85e3d0b9dbc7971bbed2afd041f8d": 0,
@@ -10600,7 +10600,7 @@
   "0x32913453dba9e4d377c7b9f0037ca5891c7ce025": 0
  },
  "paper": {
-  "equity": 102.21307707350108,
+  "equity": 102.21262991742175,
   "positions": {
    "BTC": {
     "coin": "BTC",
@@ -10613,14 +10613,14 @@
     "opened_ts": 1798209989.2158027,
     "tag": "copy",
     "convergence": 5,
-    "last_funding_ts": 1798224320.7902691
+    "last_funding_ts": 1798225253.8173735
    }
   },
   "realized": 17.470051306334636,
   "fees_paid": 16.029928569632855,
   "wins": 223,
   "losses": 238,
-  "funding_net": 0.7729543368012395
+  "funding_net": 0.7725071807219048
  },
  "equity_curve": [
   {
@@ -244182,6 +244182,21 @@
    "t": "2026-12-25T18:45:10+00:00",
    "cycle": 46712,
    "equity_mtm": 102.049
+  },
+  {
+   "t": "2026-12-25T18:50:22+00:00",
+   "cycle": 46713,
+   "equity_mtm": 101.9736
+  },
+  {
+   "t": "2026-12-25T18:55:33+00:00",
+   "cycle": 46714,
+   "equity_mtm": 102.0961
+  },
+  {
+   "t": "2026-12-25T19:00:43+00:00",
+   "cycle": 46715,
+   "equity_mtm": 102.0737
   }
  ],
  "elite": [
