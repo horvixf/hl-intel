@@ -8346,25 +8346,25 @@
     "side": "SHORT",
     "size": 4.63545,
     "entry": 49984.1,
-    "notional": 231322.86135
+    "notional": 230799.0555
    },
    "ETH": {
     "side": "SHORT",
     "size": 191.0433,
     "entry": 1590.12,
-    "notional": 303319.44741
+    "notional": 302784.52617
    },
    "SOL": {
     "side": "SHORT",
     "size": 62.58,
     "entry": 61.057,
-    "notional": 3832.3992
+    "notional": 3828.70698
    },
    "ZEC": {
     "side": "SHORT",
     "size": 31.13,
     "entry": 801.0123,
-    "notional": 25381.5342
+    "notional": 25320.8307
    }
   },
   "0xe445283d46d814af9ab554d5afb40afb28b91935": {},
@@ -8493,7 +8493,7 @@
     "side": "LONG",
     "size": 30.0,
     "entry": 49508.2,
-    "notional": 1497000.0
+    "notional": 1493700.0
    }
   },
   "0xd9285a970b2f24a630ee3f288a8dfbd11cf30ef3": {
@@ -8710,7 +8710,7 @@
     "side": "LONG",
     "size": 9.25931,
     "entry": 46878.1,
-    "notional": 462067.34693
+    "notional": 461021.0449
    }
   },
   "0x26ae45a9972e48bea4e22be17a848c41804e2b51": {
@@ -9146,7 +9146,7 @@
     "side": "SHORT",
     "size": 6.56056,
     "entry": 50037.9,
-    "notional": 327391.62568
+    "notional": 326650.2824
    }
   },
   "0x2272415ad9db0526f4db629f3f03637780510309": {},
@@ -9165,7 +9165,7 @@
     "side": "LONG",
     "size": 3592036.8,
     "entry": 0.05084,
-    "notional": 225220.70736
+    "notional": 226801.203552
    }
   },
   "0x096eceb86a9d9a2baa07315464daaa84d0cc07d1": {},
@@ -9212,7 +9212,7 @@
     "side": "LONG",
     "size": 4.11635,
     "entry": 46897.4,
-    "notional": 205405.865
+    "notional": 204953.0665
    }
   },
   "0x50d10bea65304d2c7b04f404141302a4acb2ee97": {
@@ -9300,7 +9300,7 @@
     "side": "SHORT",
     "size": 42.45034,
     "entry": 49832.7,
-    "notional": 2118271.966
+    "notional": 2113602.4286
    }
   },
   "0x3da36da44a0e67e7f0273333ec870248aa38740f": {
@@ -9337,7 +9337,7 @@
     "side": "LONG",
     "size": 4.65821,
     "entry": 43893.0,
-    "notional": 232458.65363
+    "notional": 231932.2759
    }
   },
   "0xc86781f99078e71c2cbf9cd8b9712d52b28b6e65": {},
@@ -9348,7 +9348,7 @@
     "side": "SHORT",
     "size": 74.0,
     "entry": 49903.4,
-    "notional": 3692822.0
+    "notional": 3684460.0
    }
   },
   "0x3923ef072f51e306f8c9b9e91adb7bc920da0dab": {
@@ -9356,7 +9356,7 @@
     "side": "LONG",
     "size": 1.78703,
     "entry": 48270.6,
-    "notional": 89172.797
+    "notional": 88976.2237
    }
   },
   "0x5c434b828c5f7436b347723545bf3cb956356b4c": {},
@@ -9366,18 +9366,18 @@
     "side": "SHORT",
     "size": 7.36531,
     "entry": 46699.1,
-    "notional": 367551.06493
+    "notional": 366718.7849
    },
    "ZEC": {
     "side": "SHORT",
     "size": 490.31,
     "entry": 612.5189,
-    "notional": 399769.3554
+    "notional": 398813.2509
    }
   },
   "0x32913453dba9e4d377c7b9f0037ca5891c7ce025": {}
  },
- "cycle": 46785,
+ "cycle": 46788,
  "fail_counts": {
   "0x3daf7f1cfd1c289e9b2fb7abb2efbd39f77455d7": 0,
   "0x6807f127eaf85e3d0b9dbc7971bbed2afd041f8d": 0,
@@ -10599,7 +10599,7 @@
   "0x32913453dba9e4d377c7b9f0037ca5891c7ce025": 0
  },
  "paper": {
-  "equity": 102.20316865655909,
+  "equity": 102.20284020324044,
   "positions": {
    "BTC": {
     "coin": "BTC",
@@ -10612,14 +10612,14 @@
     "opened_ts": 1798209989.2158027,
     "tag": "copy",
     "convergence": 5,
-    "last_funding_ts": 1798246683.9852066
+    "last_funding_ts": 1798247613.8913724
    }
   },
   "realized": 17.470051306334636,
   "fees_paid": 16.029928569632855,
   "wins": 223,
   "losses": 238,
-  "funding_net": 0.763045919859253
+  "funding_net": 0.7627174665406055
  },
  "equity_curve": [
   {
@@ -244546,6 +244546,21 @@
    "t": "2026-12-26T00:57:54+00:00",
    "cycle": 46785,
    "equity_mtm": 103.2824
+  },
+  {
+   "t": "2026-12-26T01:03:05+00:00",
+   "cycle": 46786,
+   "equity_mtm": 103.2488
+  },
+  {
+   "t": "2026-12-26T01:08:15+00:00",
+   "cycle": 46787,
+   "equity_mtm": 103.0145
+  },
+  {
+   "t": "2026-12-26T01:13:24+00:00",
+   "cycle": 46788,
+   "equity_mtm": 102.9754
   }
  ],
  "elite": [
