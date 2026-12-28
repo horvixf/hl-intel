@@ -7711,13 +7711,13 @@
     "side": "SHORT",
     "size": 5.24566,
     "entry": 49156.0,
-    "notional": 254619.09074
+    "notional": 254676.793
    },
    "ETH": {
     "side": "SHORT",
     "size": 311.9919,
     "entry": 1729.01,
-    "notional": 482791.865655
+    "notional": 482932.26201
    }
   },
   "0x960de22c692fc76352541dff5ca65cdbb3f881b6": {
@@ -7765,7 +7765,7 @@
     "side": "SHORT",
     "size": 4.5,
     "entry": 48792.5,
-    "notional": 218380.5
+    "notional": 218475.0
    }
   },
   "0x6519f3ae07666567115220542f6dbfb443de06a8": {},
@@ -8339,31 +8339,31 @@
     "side": "LONG",
     "size": 4.45373,
     "entry": 49013.4,
-    "notional": 216135.06317
+    "notional": 216228.5915
    },
    "ETH": {
     "side": "LONG",
     "size": 131.3398,
     "entry": 1563.19,
-    "notional": 203195.80458
+    "notional": 203300.87642
    },
    "SOL": {
     "side": "LONG",
     "size": 735.35,
     "entry": 59.662,
-    "notional": 43493.74645
+    "notional": 43518.74835
    },
    "XRP": {
     "side": "LONG",
     "size": 187049.0,
     "entry": 0.789023,
-    "notional": 142450.90693
+    "notional": 142600.54613
    },
    "ZEC": {
     "side": "SHORT",
     "size": 50.35,
     "entry": 789.4463,
-    "notional": 39963.802
+    "notional": 40109.3135
    }
   },
   "0xe445283d46d814af9ab554d5afb40afb28b91935": {},
@@ -8372,7 +8372,7 @@
     "side": "LONG",
     "size": 10.52849,
     "entry": 48513.8,
-    "notional": 510937.09121
+    "notional": 511158.1895
    }
   },
   "0xd4e448d259798d74b98bced4ca8c1ec8edc4d045": {},
@@ -9250,7 +9250,7 @@
     "side": "SHORT",
     "size": 226.0295,
     "entry": 1589.9,
-    "notional": 349769.349775
+    "notional": 349871.06305
    }
   },
   "0x2446c761b01f2c8806839a57ee5d0300903285f3": {},
@@ -9361,13 +9361,13 @@
     "side": "SHORT",
     "size": 1.75,
     "entry": 50664.0,
-    "notional": 84943.25
+    "notional": 84962.5
    },
    "ETH": {
     "side": "SHORT",
     "size": 5.1817,
     "entry": 1544.81,
-    "notional": 8018.421665
+    "notional": 8020.75343
    }
   },
   "0xe61a06453ab4e1aa6afa3883da89b764a1f57f0e": {
@@ -9383,7 +9383,7 @@
     "side": "SHORT",
     "size": 11.06592,
     "entry": 48975.9,
-    "notional": 537018.03168
+    "notional": 537250.416
    }
   },
   "0x8cb86f6847a0a9a4c00c9517b734c6a358c0c494": {},
@@ -9392,7 +9392,7 @@
     "side": "LONG",
     "size": 137.7116,
     "entry": 1601.35,
-    "notional": 213053.61636
+    "notional": 213163.78564
    }
   },
   "0xeb2c29a8917422b3ff466f74539b206318c40118": {
@@ -9416,7 +9416,7 @@
     "side": "SHORT",
     "size": 12.0,
     "entry": 49450.0,
-    "notional": 582468.0
+    "notional": 582588.0
    }
   },
   "0x8f679eb8059c5f498deea67f3b383ded582045b4": {},
@@ -9433,11 +9433,11 @@
     "side": "LONG",
     "size": 5.5957,
     "entry": 48523.4,
-    "notional": 271553.7253
+    "notional": 271671.235
    }
   }
  },
- "cycle": 47572,
+ "cycle": 47575,
  "fail_counts": {
   "0x3daf7f1cfd1c289e9b2fb7abb2efbd39f77455d7": 0,
   "0x6807f127eaf85e3d0b9dbc7971bbed2afd041f8d": 0,
@@ -10678,7 +10678,7 @@
   "0x61ed849fd49406723de9a20ce75b5f1d95c961df": 0
  },
  "paper": {
-  "equity": 96.12376656418661,
+  "equity": 96.1240209050294,
   "positions": {
    "ETH": {
     "coin": "ETH",
@@ -10691,14 +10691,14 @@
     "opened_ts": 1798465112.8909788,
     "tag": "copy",
     "convergence": 2,
-    "last_funding_ts": 1798486884.6769242
+    "last_funding_ts": 1798487814.0831873
    }
   },
   "realized": 11.582199920851505,
   "fees_paid": 16.151888637804316,
   "wins": 224,
   "losses": 240,
-  "funding_net": 0.6934552811414753
+  "funding_net": 0.6937096219842763
  },
  "equity_curve": [
   {
@@ -248560,6 +248560,21 @@
    "t": "2026-12-28T19:41:15+00:00",
    "cycle": 47572,
    "equity_mtm": 96.0596
+  },
+  {
+   "t": "2026-12-28T19:46:26+00:00",
+   "cycle": 47573,
+   "equity_mtm": 96.1436
+  },
+  {
+   "t": "2026-12-28T19:51:35+00:00",
+   "cycle": 47574,
+   "equity_mtm": 95.9927
+  },
+  {
+   "t": "2026-12-28T19:56:45+00:00",
+   "cycle": 47575,
+   "equity_mtm": 96.0263
   }
  ],
  "elite": [
